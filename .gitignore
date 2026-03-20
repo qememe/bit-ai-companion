@@ -1,0 +1,5 @@
+bit_companion
+config.json
+output/
+*.log
+include/nlohmann/json.hpp

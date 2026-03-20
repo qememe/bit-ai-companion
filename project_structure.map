@@ -1,0 +1,13 @@
+ROOT/
+├── .ai_rules/          # Правила для самого компаньона (те, что мы писали выше)
+├── src/
+│   ├── main.cpp        # Главный цикл (UI + Loop)
+│   ├── api_client.cpp  # Работа с ProxyAPI (libcurl)
+│   ├── file_manager.cpp# Работа с ФС (std::filesystem)
+│   └── ui_renderer.cpp # ASCII графика и вывод
+├── include/
+│   ├── api_client.hpp
+│   ├── file_manager.hpp
+│   └── ui_renderer.hpp
+├── build/              # Папка сборки (игнорировать)
+└── CMakeLists.txt      # Конфиг сборки
